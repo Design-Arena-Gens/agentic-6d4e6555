@@ -1,0 +1,5 @@
+:root{ color-scheme: light; }
+*{ box-sizing: border-box; }
+html,body{ height:100%; }
+body{ margin:0; }
+.visually-hidden{ position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden; }
